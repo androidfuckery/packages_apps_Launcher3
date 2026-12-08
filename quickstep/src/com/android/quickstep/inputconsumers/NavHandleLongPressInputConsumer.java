@@ -50,8 +50,7 @@ import com.android.systemui.shared.system.InputMonitorCompat;
 public class NavHandleLongPressInputConsumer extends DelegateInputConsumer {
 
     private static final String TAG = "NavHandleLongPressIC";
-    private static final boolean DEBUG_NAV_HANDLE = Utilities.isPropertyEnabled(
-            NAV_HANDLE_LONG_PRESS);
+    private static final boolean DEBUG_NAV_HANDLE = false;
 
     @VisibleForTesting static final String CANCEL_REASON_INTERCEPT_DISALLOWED =
             "intercept disallowed by child input consumer";

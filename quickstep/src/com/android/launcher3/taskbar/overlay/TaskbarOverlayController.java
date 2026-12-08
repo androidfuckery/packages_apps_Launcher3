@@ -80,7 +80,7 @@ public final class TaskbarOverlayController
 
     private static final String TAG = "TaskbarOverlayController";
     private static final String WINDOW_TITLE = "Taskbar Overlay";
-    private static final boolean DEBUG = BuildConfig.IS_DEBUG_DEVICE;
+    private static final boolean DEBUG = false;
 
     private final TaskbarActivityContext mTaskbarContext;
     private final Context mWindowContext;

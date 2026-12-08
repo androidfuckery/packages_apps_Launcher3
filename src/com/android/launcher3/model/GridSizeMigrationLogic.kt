@@ -571,6 +571,6 @@ constructor(
 
     companion object {
         private const val TAG = "GridSizeMigrationLogic"
-        private const val DEBUG = BuildConfig.IS_DEBUG_DEVICE
+        private const val DEBUG = false
     }
 }

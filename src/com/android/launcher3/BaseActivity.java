@@ -76,7 +76,7 @@ import java.util.StringJoiner;
 public abstract class BaseActivity extends Activity implements ActivityContext {
 
     private static final String TAG = "BaseActivity";
-    static final boolean DEBUG = BuildConfig.IS_DEBUG_DEVICE;
+    static final boolean DEBUG = false;
 
     public static final int INVISIBLE_BY_STATE_HANDLER = 1 << 0;
     public static final int INVISIBLE_BY_APP_TRANSITIONS = 1 << 1;

@@ -66,8 +66,8 @@ import java.util.List;
 public class AllAppsRecyclerView extends FastScrollRecyclerView {
     protected static final String TAG = "AllAppsRecyclerView";
     private static final boolean DEBUG = false;
-    private static final boolean DEBUG_LATENCY = Utilities.isPropertyEnabled(SEARCH_LOGGING);
     private Consumer<View> mChildAttachedConsumer;
+    private static final boolean DEBUG_LATENCY = false;
 
     protected final int mNumAppsPerRow;
     private final AllAppsFastScrollHelper mFastScrollHelper;

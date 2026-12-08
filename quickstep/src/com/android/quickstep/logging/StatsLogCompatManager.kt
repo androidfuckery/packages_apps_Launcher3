@@ -548,8 +548,8 @@ object StatsLogCompatManager {
     private const val TAG = "StatsLog"
     private const val LATENCY_TAG = "StatsLatencyLog"
     private const val IMPRESSION_TAG = "StatsImpressionLog"
-    private val IS_VERBOSE = Utilities.isPropertyEnabled(LogConfig.STATSLOG)
-    private val DEBUG = !Utilities.isRunningInTestHarness()
+    private val IS_VERBOSE = false
+    private val DEBUG = false
     private val DEFAULT_INSTANCE_ID: InstanceId = InstanceId.fakeInstanceId(0)
 
     // LauncherAtom.ItemInfo.getDefaultInstance() should be used but until launcher proto

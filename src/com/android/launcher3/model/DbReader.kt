@@ -239,6 +239,6 @@ class DbReader(val mDb: SQLiteDatabase, val mTableName: String, val mContext: Co
 
     companion object {
         private const val TAG = "DbReader"
-        private const val DEBUG = BuildConfig.IS_DEBUG_DEVICE
+        private const val DEBUG = false
     }
 }

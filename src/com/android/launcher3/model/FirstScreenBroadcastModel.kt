@@ -114,7 +114,7 @@ data class FirstScreenBroadcastModel(
 
     companion object {
         private const val TAG = "FirstScreenBroadcastModel"
-        private const val DEBUG = BuildConfig.IS_DEBUG_DEVICE
+        private const val DEBUG = false
 
         private const val ACTION_FIRST_SCREEN_ACTIVE_INSTALLS =
             "com.android.launcher3.action.FIRST_SCREEN_ACTIVE_INSTALLS"

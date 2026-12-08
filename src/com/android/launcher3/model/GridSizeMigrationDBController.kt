@@ -34,7 +34,7 @@ import com.android.launcher3.util.IntArray
  */
 object GridSizeMigrationDBController {
     const val TAG = "GridSizeMigrationDBController"
-    const val DEBUG = BuildConfig.IS_DEBUG_DEVICE
+    const val DEBUG = false
 
     /** Check given a new IDP, if migration is necessary. */
     @JvmStatic

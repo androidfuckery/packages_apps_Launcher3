@@ -139,7 +139,7 @@ import javax.inject.Provider;
 public class LoaderTask implements Runnable {
     private static final String TAG = "LoaderTask";
 
-    private static final boolean DEBUG = BuildConfig.IS_DEBUG_DEVICE;
+    private static final boolean DEBUG = false;
 
     public final String name;
     private final Context mContext;

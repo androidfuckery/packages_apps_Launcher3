@@ -67,7 +67,7 @@ import javax.inject.Provider;
 public class AllAppsList {
 
     private static final String TAG = "AllAppsList";
-    private static final boolean DEBUG = BuildConfig.IS_DEBUG_DEVICE;
+    private static final boolean DEBUG = false;
 
     public static final int DEFAULT_APPLICATIONS_NUMBER = 42;
 

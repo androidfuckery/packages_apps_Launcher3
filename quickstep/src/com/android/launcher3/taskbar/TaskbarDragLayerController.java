@@ -48,8 +48,7 @@ import java.io.PrintWriter;
 public class TaskbarDragLayerController implements TaskbarControllers.LoggableTaskbarController,
         TaskbarControllers.BackgroundRendererController {
 
-    private static final boolean DEBUG = SystemProperties.getBoolean(
-            "persist.debug.draw_taskbar_debug_ui", false);
+    private static final boolean DEBUG = false;
 
     private final TaskbarActivityContext mActivity;
     private final TaskbarDragLayer mTaskbarDragLayer;
