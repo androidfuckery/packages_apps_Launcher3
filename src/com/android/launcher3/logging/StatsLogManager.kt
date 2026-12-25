@@ -323,14 +323,8 @@ constructor(
         LAUNCHER_SWIPE_DOWN_WORKSPACE_NOTISHADE_OPEN(651),
         @UiEvent(doc = "Notification dismissed by swiping right.")
         LAUNCHER_NOTIFICATION_DISMISSED(652),
-        @UiEvent(doc = "Current grid size is changed to 2x2") LAUNCHER_GRID_SIZE_2_BY_2(2181),
-        @UiEvent(doc = "Current grid size is changed to 3x3") LAUNCHER_GRID_SIZE_3_BY_3(2182),
-        @UiEvent(doc = "Current grid size is changed to 4x4") LAUNCHER_GRID_SIZE_4_BY_4(2183),
-        @UiEvent(doc = "Current grid size is changed to 4x5") LAUNCHER_GRID_SIZE_4_BY_5(2184),
-        @UiEvent(doc = "Current grid size is changed to 4x6") LAUNCHER_GRID_SIZE_4_BY_6(2185),
-        @UiEvent(doc = "Current grid size is changed to 5x5") LAUNCHER_GRID_SIZE_5_BY_5(2186),
-        @UiEvent(doc = "Current grid size is changed to 5x6") LAUNCHER_GRID_SIZE_5_BY_6(2187),
-        @UiEvent(doc = "Current grid size is changed to 6x5") LAUNCHER_GRID_SIZE_6_BY_5(2188),
+        @UiEvent(doc = "Current grid size is changed to 4x6") LAUNCHER_GRID_SIZE_4_BY_6(2183),
+        @UiEvent(doc = "Current grid size is changed to 5x7") LAUNCHER_GRID_SIZE_5_BY_7(2186),
         @UiEvent(doc = "App icon shape changed to Circle") LAUNCHER_ICON_SHAPE_CIRCLE(2229),
         @UiEvent(doc = "App icon shape changed to Square") LAUNCHER_ICON_SHAPE_SQUARE(2230),
         @UiEvent(doc = "App icon shape changed to 4-sided Cookie")

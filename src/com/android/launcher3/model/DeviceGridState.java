@@ -126,22 +126,10 @@ public class DeviceGridState implements Comparable<DeviceGridState> {
     public LauncherEvent getWorkspaceSizeEvent() {
         if (!TextUtils.isEmpty(mGridSizeString)) {
             switch (mGridSizeString) {
-                case "2,2":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_2_BY_2;
-                case "3,3":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_3_BY_3;
-                case "4,4":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_4_BY_4;
-                case "4,5":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_4_BY_5;
                 case "4,6":
                     return LauncherEvent.LAUNCHER_GRID_SIZE_4_BY_6;
-                case "5,5":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_5_BY_5;
-                case "5,6":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_5_BY_6;
-                case "6,5":
-                    return LauncherEvent.LAUNCHER_GRID_SIZE_6_BY_5;
+                case "5,7":
+                    return LauncherEvent.LAUNCHER_GRID_SIZE_5_BY_7;
             }
         }
         return null;
