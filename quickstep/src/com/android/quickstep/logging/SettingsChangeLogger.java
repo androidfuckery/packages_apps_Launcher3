@@ -22,20 +22,18 @@ import static com.android.launcher3.graphics.ThemeManager.PREF_ICON_SHAPE;
 import static com.android.launcher3.graphics.theme.ThemePreference.MONO_THEME_VALUE;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_HOME_SCREEN_SUGGESTIONS_DISABLED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_HOME_SCREEN_SUGGESTIONS_ENABLED;
-import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_ARCH;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_CIRCLE;
-import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_FOUR_SIDED_COOKIE;
-import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_SEVEN_SIDED_COOKIE;
+import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_ROUNDED_RECT;
+import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_SQUIRCLE;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ICON_SHAPE_SQUARE;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_NOTIFICATION_DOT_DISABLED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_NOTIFICATION_DOT_ENABLED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_THEMED_ICON_DISABLED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_THEMED_ICON_ENABLED;
 import static com.android.launcher3.model.PredictionUpdateTask.LAST_PREDICTION_ENABLED;
-import static com.android.launcher3.shapes.ShapesProvider.ARCH_KEY;
 import static com.android.launcher3.shapes.ShapesProvider.CIRCLE_KEY;
-import static com.android.launcher3.shapes.ShapesProvider.FOUR_SIDED_COOKIE_KEY;
-import static com.android.launcher3.shapes.ShapesProvider.SEVEN_SIDED_COOKIE_KEY;
+import static com.android.launcher3.shapes.ShapesProvider.SQUIRCLE_KEY;
+import static com.android.launcher3.shapes.ShapesProvider.ROUNDED_RECT_KEY;
 import static com.android.launcher3.shapes.ShapesProvider.SQUARE_KEY;
 import static com.android.launcher3.util.Executors.MAIN_EXECUTOR;
 import static com.android.launcher3.util.SettingsCache.NOTIFICATION_BADGING_URI;
@@ -239,10 +237,9 @@ public class SettingsChangeLogger implements OnSharedPreferenceChangeListener {
             Optional.ofNullable(
                     switch (LauncherPrefs.get(mContext).get(PREF_ICON_SHAPE)) {
                         case CIRCLE_KEY -> LAUNCHER_ICON_SHAPE_CIRCLE;
+                        case SQUIRCLE_KEY -> LAUNCHER_ICON_SHAPE_SQUIRCLE;
+                        case ROUNDED_RECT_KEY -> LAUNCHER_ICON_SHAPE_ROUNDED_RECT;
                         case SQUARE_KEY -> LAUNCHER_ICON_SHAPE_SQUARE;
-                        case FOUR_SIDED_COOKIE_KEY -> LAUNCHER_ICON_SHAPE_FOUR_SIDED_COOKIE;
-                        case SEVEN_SIDED_COOKIE_KEY -> LAUNCHER_ICON_SHAPE_SEVEN_SIDED_COOKIE;
-                        case ARCH_KEY -> LAUNCHER_ICON_SHAPE_ARCH;
                         default -> null;
                     }
             ).ifPresent(logger::log);

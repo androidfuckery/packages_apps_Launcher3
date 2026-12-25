@@ -647,6 +647,10 @@
     <!-- Strings for icon shapes -->
     <!-- label for circle shape option in customization picker -->
     <string name="circle_shape_title">Circle</string>
+    <!-- label for squircle shape option in customization picker -->
+    <string name="squircle_shape_title">Squircle</string>
+    <!-- label for rounded rectangle shape option in customization picker -->
+    <string name="rounded_rect_shape_title">Rounded Rectangle</string>
     <!-- label for square shape option in customization picker -->
     <string name="square_shape_title">Square</string>
     <!-- label for 4-sided cookie option shape in customization picker -->

@@ -327,11 +327,8 @@ constructor(
         @UiEvent(doc = "Current grid size is changed to 5x7") LAUNCHER_GRID_SIZE_5_BY_7(2186),
         @UiEvent(doc = "App icon shape changed to Circle") LAUNCHER_ICON_SHAPE_CIRCLE(2229),
         @UiEvent(doc = "App icon shape changed to Square") LAUNCHER_ICON_SHAPE_SQUARE(2230),
-        @UiEvent(doc = "App icon shape changed to 4-sided Cookie")
-        LAUNCHER_ICON_SHAPE_FOUR_SIDED_COOKIE(2231),
-        @UiEvent(doc = "App icon shape changed to 7-sided Cookie")
-        LAUNCHER_ICON_SHAPE_SEVEN_SIDED_COOKIE(2232),
-        @UiEvent(doc = "App icon shape changed to Arch") LAUNCHER_ICON_SHAPE_ARCH(2233),
+        @UiEvent(doc = "App icon shape changed to Squircle") LAUNCHER_ICON_SHAPE_SQUIRCLE(2231),
+        @UiEvent(doc = "App icon shape changed to Rounded Rectangle") LAUNCHER_ICON_SHAPE_ROUNDED_RECT(2232),
         @UiEvent(doc = "Launcher entered into AllApps state.") LAUNCHER_ALLAPPS_ENTRY(692),
         @UiEvent(doc = "Launcher exited from AllApps state.") LAUNCHER_ALLAPPS_EXIT(693),
         @UiEvent(doc = "User closed the AllApps keyboard.") LAUNCHER_ALLAPPS_KEYBOARD_CLOSED(694),
